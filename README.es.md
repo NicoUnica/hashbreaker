@@ -116,3 +116,4 @@ Solo uso educativo y autorizado. El acceso no autorizado a sistemas informático
 ## Licencia
 
 Licencia MIT - ver archivo [LICENSE](LICENSE).
+<img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/ae622bff-90a6-493e-bb43-7dffe3eec21f" />
