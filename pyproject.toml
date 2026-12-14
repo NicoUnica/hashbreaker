@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hashbreaker"
+dynamic = ["version", "dependencies"]
+description = "Rich terminal interface for a Windows native password audit engine"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+classifiers = [
+  "Environment :: Console",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+
+[tool.setuptools.packages.find]
+include = ["hashbreaker*"]
+
+[tool.setuptools.dynamic]
+version = {attr = "hashbreaker.__version__"}
+dependencies = {file = ["requirements.txt"]}
