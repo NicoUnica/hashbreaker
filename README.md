@@ -116,4 +116,4 @@ Educational and authorized use only. Unauthorized access to computer systems is 
 ## License
 
 MIT License - see [LICENSE](LICENSE) file.
-<img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/bd61d090-0dc4-413d-8e66-8122ef5ed170" />
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/55ccebc5-9fc9-4597-a3dd-39384db58136" />
